@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Área Segura</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .caixa-sucesso {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 100%;
+            max-width: 400px;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: #dc3545;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="caixa-sucesso">
+        <h2>Área Logada com Sucesso! 🌟</h2>
+        <!-- O Flask vai substituir esse {{ nome }} pelo nome real do usuário -->
+        <p>Seja muito bem-vindo, <b>{{ nome }}</b>.</p>
+        <p>Você acessou o sistema com segurança.</p>
+        
+        <a href="/">Sair do Sistema (Logout)</a>
+    </div>
+</body>
+</html>
